@@ -1,0 +1,9 @@
+# App routes -> Lovable app (temporary until app.menvate.com exists)
+#/dashboard etc should go to the app
+/dashboard        https://menvate2.lovable.app/dashboard        302
+/signin           https://menvate2.lovable.app/signin           302
+/signup           https://menvate2.lovable.app/signup           302
+/assessment       https://menvate2.lovable.app/assessment       302
+/book             https://menvate2.lovable.app/book             302
+/book-now         https://menvate2.lovable.app/book-now         302
+/api/*            https://menvate2.lovable.app/api/:splat       302
